@@ -65,7 +65,9 @@
   "overrides": {
     "style-dictionary": {
       "glob": "^11.0.0"
-    }
+    },
+    "cross-spawn": "^7.1.0",
+    "shell-quote": "^1.11.0"
   },
   "author": "",
   "license": "ISC",
