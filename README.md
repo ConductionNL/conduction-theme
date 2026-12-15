@@ -15,6 +15,8 @@ Every release gets an entry in the changelog below.
 ## Changelog
 
 - **Version 2.0 (breaking changes from 1.1.x)**
+  - 2.2.0:
+    - Added Vlaardingen theme.
   - 2.1.0:
     - Added OpenWOO theme.
     - Set package author to Conduction for the Conduction, OpenWOO and OpenCatalogi themes.

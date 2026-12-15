@@ -1,0 +1,13 @@
+{
+  "utrecht": {
+    "page-footer": {
+      "background-color": { "value": "{vlaardingen.color.petrol.34}" },
+      "background-image": { "value": "unset" },
+      "color": { "value": "{vlaardingen.color.white.100}" },
+      "padding-inline-end": { "value": "{vlaardingen.size.sm}" },
+      "padding-inline-start": { "value": "{vlaardingen.size.sm}" },
+      "padding-block-end": { "value": "{vlaardingen.size.2xl}" },
+      "padding-block-start": { "value": "{vlaardingen.size.2xl}" }
+    }
+  }
+}

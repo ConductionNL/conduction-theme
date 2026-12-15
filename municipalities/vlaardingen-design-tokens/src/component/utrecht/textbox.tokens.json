@@ -1,0 +1,32 @@
+{
+  "utrecht": {
+    "textbox": {
+      "border-bottom-width": {},
+      "border-color": { "value": "{vlaardingen.color.grey.33}" },
+      "border-radius": { "value": "0px" },
+      "border-width": { "value": 0, "comment": "The search field on vlaardingen.nl has no border" },
+      "color": { "value": "{vlaardingen.color.grey.33}" },
+      "font-family": { "value": "{vlaardingen.typography.arial.font-family}" },
+      "font-size": { "value": "1.4rem", "comment": "Renders 22.4px, the search field text size on vlaardingen.nl" },
+      "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+      "min-inline-height": {},
+      "max-inline-size": {},
+      "padding-block-end": { "value": "9px", "comment": "Makes the field 44px tall like the search field on vlaardingen.nl" },
+      "padding-block-start": { "value": "9px" },
+      "padding-inline-end": { "value": "20px" },
+      "padding-inline-start": { "value": "20px" },
+      "disabled": {
+        "border-color": { "value": "{vlaardingen.color.grey.87}" },
+        "color": {}
+      },
+      "invalid": {
+        "border-color": { "value": "{vlaardingen.color.error}" },
+        "border-width": { "value": "{vlaardingen.size.4xs}" }
+      },
+      "read-only": {
+        "border-color": { "value": "{vlaardingen.color.grey.33}" },
+        "color": {}
+      }
+    }
+  }
+}

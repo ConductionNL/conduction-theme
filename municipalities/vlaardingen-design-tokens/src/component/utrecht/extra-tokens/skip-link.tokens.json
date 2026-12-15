@@ -1,0 +1,28 @@
+{
+  "utrecht": {
+    "skip-link": {
+      "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+      "font-size": { "value": "{vlaardingen.font-size.md}" },
+      "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+      "outline-style": {},
+      "outline-color": {},
+      "outline-offset": { "value": "-1px" },
+      "outline-width": {},
+      "border-radius": { "value": "0px" },
+      "focus": {
+        "text-decoration": { "value": "{utrecht.skip-link.text-decoration}" }
+      },
+      "inset-block-start": {},
+      "inset-inline-start": {},
+      "box-shadow-width": {},
+      "border-width": {},
+      "border-style": {},
+      "border-color": {},
+      "border-bottom-width": {},
+      "border-bottom-style": {},
+      "border-bottom-color": {},
+      "width": { "value": "100%" },
+      "justify-content": { "value": "center" }
+    }
+  }
+}

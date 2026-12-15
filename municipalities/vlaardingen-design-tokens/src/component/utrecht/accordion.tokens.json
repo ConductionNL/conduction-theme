@@ -1,0 +1,68 @@
+{
+  "utrecht": {
+    "accordion": {
+      "button": {
+        "background-color": { "value": "transparent" },
+        "border-color": { "value": "{vlaardingen.color.primary}" },
+        "border-width": { "value": "0 0 1px 0" },
+        "color": { "value": "{vlaardingen.color.primary}" },
+        "active": {
+          "background-color": { "value": "transparent" },
+          "border-color": { "value": "{vlaardingen.color.primary}" },
+          "color": { "value": "{vlaardingen.color.primary}" }
+        },
+        "expanded": {
+          "background-color": { "value": "transparent" },
+          "border-color": { "value": "{vlaardingen.color.primary}" },
+          "color": { "value": "{vlaardingen.color.primary}" }
+        },
+        "focus": {
+          "background-color": { "value": "transparent" },
+          "border-color": { "value": "{vlaardingen.color.primary}" },
+          "color": { "value": "{vlaardingen.color.primary}" }
+        },
+        "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+        "font-size": { "value": "{vlaardingen.font-size.2xl}" },
+        "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+        "hover": {
+          "background-color": { "value": "transparent" },
+          "border-color": { "value": "{vlaardingen.color.primary-hover}" },
+          "color": { "value": "{vlaardingen.color.primary-hover}" }
+        },
+        "icon": {
+          "margin-inline-start": { "value": "{vlaardingen.size.xs}" },
+          "margin-inline-end": { "value": "{vlaardingen.size.xs}" },
+          "margin-block-start": { "value": "{vlaardingen.size.xs}" },
+          "margin-block-end": { "value": "{vlaardingen.size.xs}" },
+          "size": {},
+          "background-color": {},
+          "fill": { "value": "currentColor" }
+        },
+        "line-height": {},
+        "padding-block-end": { "value": "{vlaardingen.size.xs}" },
+        "padding-block-start": { "value": "{vlaardingen.size.xs}" },
+        "padding-inline-end": { "value": "{vlaardingen.size.xs}" },
+        "padding-inline-start": { "value": "{vlaardingen.size.xs}" }
+      },
+      "panel": {
+        "padding-inline-start": { "value": "{vlaardingen.size.md}" },
+        "padding-inline-end": { "value": "{vlaardingen.size.md}" },
+        "padding-block-start": { "value": "{vlaardingen.size.md}" },
+        "padding-block-end": { "value": "{vlaardingen.size.md}" },
+        "border-width": { "value": "{vlaardingen.size.4xs}" },
+        "border-color": { "value": "{vlaardingen.color.black.0}" }
+      },
+      "section": {
+        "margin-block-start": {},
+        "margin-block-end": {},
+        "border-width": {},
+        "border-color": {},
+        "border-block-end-width": {}
+      },
+      "border-radius": { "value": "0px" },
+      "icon": {
+        "arrow-down": { "value": "transparent" }
+      }
+    }
+  }
+}

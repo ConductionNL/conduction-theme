@@ -1,0 +1,39 @@
+{
+  "conduction": {
+    "input-select": {
+      "background-color": { "value": "{vlaardingen.color.white.100}" },
+      "border": { "value": "{vlaardingen.size.4xs} solid {vlaardingen.color.grey.33}" },
+      "border-focus": { "value": "{utrecht.focus.outline-width} {utrecht.focus.outline-style} {utrecht.focus.outline-color}" },
+      "border-radius": { "value": "{utrecht.form-input.border-radius}" },
+      "invalid-border-color": { "value": "{vlaardingen.color.error}" },
+      "padding-block-end": { "value": "5px", "comment": "Makes the control 50px tall like the vlaardingen.nl search filters" },
+      "padding-block-start": { "value": "5px" },
+      "hover": {},
+      "focus": {},
+      "list-option": {
+        "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+        "background-color": {},
+        "color": {},
+        "hover": {
+          "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+          "background-color": { "value": "{vlaardingen.color.petrol.87}" },
+          "color": { "value": "{vlaardingen.color.black.0}" }
+        },
+        "selected": {
+          "background-color": {},
+          "color": {}
+        },
+        "focus": {
+          "background-color": { "value": "{vlaardingen.color.petrol.87}" },
+          "color": { "value": "{vlaardingen.color.black.0}" }
+        }
+      },
+      "placeholder": {
+        "color": {
+          "value": "{utrecht.form-input.placeholder.color}"
+        },
+        "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "@conduction/theme",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Conduction's design tokens theme",
   "main": "index.js",
   "repository": {
@@ -36,6 +36,7 @@
     "build:stichtse-vecht": "cd ./municipalities/stichtse-vecht-design-tokens && npm run build",
     "build:tubbergen": "cd ./municipalities/tubbergen-design-tokens && npm run build",
     "build:vaals": "cd ./municipalities/vaals-design-tokens && npm run build",
+    "build:vlaardingen": "cd ./municipalities/vlaardingen-design-tokens && npm run build",
     "build:voorschoten": "cd ./municipalities/voorschoten-design-tokens && npm run build",
     "build:wassenaar": "cd ./municipalities/wassenaar-design-tokens && npm run build",
     "build:zutphen": "cd ./municipalities/zutphen-design-tokens && npm run build",

@@ -1,0 +1,14 @@
+{
+  "utrecht": {
+    "radio-button": {
+      "min-block-size": { "value": "16px" },
+      "min-inline-size": { "value": "16px" },
+      "checked-disabled": {
+        "border-color": { "value": "{vlaardingen.color.grey.82}" },
+        "border-width": { "value": "{vlaardingen.size.4xs}" },
+        "background-color": { "value": "{vlaardingen.color.white.100}" },
+        "color": { "value": "{vlaardingen.color.grey.82}" }
+      }
+    }
+  }
+}

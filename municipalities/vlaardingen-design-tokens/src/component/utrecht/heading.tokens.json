@@ -1,0 +1,49 @@
+{
+  "utrecht": {
+    "heading-1": {
+      "color": { "value": "{vlaardingen.color.primary}" },
+      "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+      "font-size": { "value": "{vlaardingen.font-size.3xl}" },
+      "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+      "line-height": { "value": "{vlaardingen.typography.line-height.heading}" },
+      "margin-block-end": { "value": "{vlaardingen.size.2xl}" },
+      "margin-block-start": { "value": "{vlaardingen.size.md}" }
+    },
+    "heading-2": {
+      "color": { "value": "{vlaardingen.color.primary}" },
+      "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+      "font-size": { "value": "{vlaardingen.font-size.2xl}" },
+      "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+      "line-height": { "value": "{vlaardingen.typography.line-height.heading}" },
+      "margin-block-end": { "value": "{vlaardingen.size.2xl}" },
+      "margin-block-start": { "value": "{vlaardingen.size.md}" }
+    },
+    "heading-3": {
+      "color": { "value": "{vlaardingen.color.primary}" },
+      "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+      "font-size": { "value": "{vlaardingen.font-size.xl}" },
+      "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+      "line-height": { "value": "{vlaardingen.typography.line-height.heading}" },
+      "margin-block-end": { "value": "{vlaardingen.size.xl}" },
+      "margin-block-start": { "value": "{vlaardingen.size.md}" }
+    },
+    "heading-4": {
+      "color": { "value": "{vlaardingen.color.primary}" },
+      "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+      "font-size": { "value": "{vlaardingen.font-size.lg}" },
+      "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+      "line-height": { "value": "{vlaardingen.typography.line-height.heading}" },
+      "margin-block-end": { "value": "{vlaardingen.size.lg}" },
+      "margin-block-start": { "value": "{vlaardingen.size.md}" }
+    },
+    "heading-5": {
+      "color": { "value": "{vlaardingen.color.primary}" },
+      "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+      "font-size": { "value": "{vlaardingen.font-size.md}" },
+      "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+      "line-height": { "value": "{vlaardingen.typography.line-height.heading}" },
+      "margin-block-end": { "value": "{vlaardingen.size.lg}" },
+      "margin-block-start": { "value": "{vlaardingen.size.md}" }
+    }
+  }
+}
