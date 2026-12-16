@@ -34,7 +34,7 @@
         "text-decoration-thickness": { "value": "{vlaardingen.size.4xs}" },
         "text-underline-offset": { "value": "{vlaardingen.size.3xs}" },
         "hover": {
-          "color": { "value": "{vlaardingen.color.white.100}" },
+          "color": { "value": "rgba(255, 255, 255, 0.8)", "comment": "vlaardingen.nl fades footer links to 80% opacity on hover" },
           "text-decoration": { "value": "underline" },
           "text-decoration-thickness": { "value": "{vlaardingen.size.4xs}" },
           "font-weight": {}

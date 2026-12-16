@@ -70,6 +70,7 @@
           "background-color": { "value": "{vlaardingen.color.red.54}" },
           "border-color": { "value": "{vlaardingen.color.red.54}" },
           "color": { "value": "{vlaardingen.color.white.100}" },
+          "text-decoration": { "value": "underline", "comment": "The red call-to-action buttons on vlaardingen.nl underline their text on hover" },
           "scale": {}
         },
         "focus": {

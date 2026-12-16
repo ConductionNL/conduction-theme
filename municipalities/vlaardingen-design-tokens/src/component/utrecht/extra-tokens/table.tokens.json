@@ -4,19 +4,18 @@
       "border-collapse": { "value": "collapse" },
       "background-color": { "value": "{vlaardingen.color.white.100}" },
       "header": {
-        "border-block-end-color": { "value": "{vlaardingen.color.grey.82}" },
-        "border-block-end-width": { "value": "{vlaardingen.size.4xs}" },
         "font-family": {}
       },
       "header-cell": {
-        "border-inline-end-width": {},
-        "border-inline-end-style": {},
-        "border-inline-end-color": {}
+        "text-align": { "value": "center" },
+        "border-inline-end-width": { "value": "{vlaardingen.size.3xs}" },
+        "border-inline-end-style": { "value": "solid" },
+        "border-inline-end-color": { "value": "{vlaardingen.color.white.100}" }
       },
       "cell": {
-        "border-inline-end-width": {},
-        "border-inline-end-style": {},
-        "border-inline-end-color": {}
+        "border-inline-end-width": { "value": "{vlaardingen.size.3xs}" },
+        "border-inline-end-style": { "value": "solid" },
+        "border-inline-end-color": { "value": "{vlaardingen.color.white.100}" }
       },
       "row": {
         "hover": {
