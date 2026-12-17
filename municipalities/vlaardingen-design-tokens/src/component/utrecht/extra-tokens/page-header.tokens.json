@@ -1,0 +1,15 @@
+{
+  "utrecht": {
+    "page-header": {
+      "logo": {
+        "max-height": {},
+        "max-width": { "value": "160px" }
+      },
+      "border-block-start": { "value": "41px solid {vlaardingen.color.slate.25}" },
+      "border-block-end": { "value": "1px solid {vlaardingen.color.grey.80}" },
+      "border-inline-start": {},
+      "border-inline-end": {},
+      "display": { "value": "block" }
+    }
+  }
+}

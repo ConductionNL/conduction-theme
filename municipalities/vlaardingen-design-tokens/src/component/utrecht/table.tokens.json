@@ -1,0 +1,60 @@
+{
+  "utrecht": {
+    "table": {
+      "border-color": { "value": "{vlaardingen.color.white.100}", "comment": "Tables on vlaardingen.nl (the raster1 style) have 2px white borders around and between the cells" },
+      "border-width": { "value": "{vlaardingen.size.3xs}" },
+      "font-family": { "value": "{utrecht.document.font-family}" },
+      "font-size": { "value": "{utrecht.document.font-size}" },
+      "line-height": { "value": "{vlaardingen.typography.line-height.body}" },
+      "margin-block-end": { "value": "16px" },
+      "margin-block-start": { "value": 0 },
+      "caption": {
+        "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+        "font-family": {},
+        "font-size": { "value": "{utrecht.document.font-size}" },
+        "color": { "value": "{utrecht.document.color}" },
+        "line-height": {},
+        "text-align": { "value": "center" },
+        "margin-block-end": {}
+      },
+      "header": {
+        "font-weight": { "value": "{vlaardingen.typography.font-weight.bold}" },
+        "background-color": { "value": "{vlaardingen.color.petrol.34}" },
+        "color": { "value": "{vlaardingen.color.white.100}" },
+        "text-transform": { "value": "unset" },
+        "border-block-end-color": {},
+        "border-block-end-width": {}
+      },
+      "header-cell": {
+        "font-size": { "value": "{utrecht.document.font-size}" },
+        "font-weight": { "value": "{vlaardingen.typography.font-weight.bold}" },
+        "color": { "value": "{vlaardingen.color.white.100}" },
+        "text-transform": { "value": "unset" }
+      },
+      "cell": {
+        "line-height": {},
+        "padding-block-end": { "value": "3px" },
+        "padding-block-start": { "value": "3px" },
+        "padding-inline-end": { "value": "3px" },
+        "padding-inline-start": { "value": "3px" },
+        "icon": {
+          "size": {}
+        }
+      },
+      "row": {
+        "border-block-end-color": { "value": "{vlaardingen.color.white.100}" },
+        "border-block-end-width": { "value": "{vlaardingen.size.3xs}" },
+        "padding-inline-end": {},
+        "padding-inline-start": {},
+        "alternate-odd": {
+          "background-color": {},
+          "color": {}
+        },
+        "alternate-even": {
+          "background-color": {},
+          "color": {}
+        }
+      }
+    }
+  }
+}

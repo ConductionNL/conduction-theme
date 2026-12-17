@@ -1,0 +1,46 @@
+{
+  "vlaardingen": {
+    "typography": {
+      "open-sans": {
+        "font-family": {
+          "value": "\"Open Sans\", Arial, sans-serif",
+          "comment": "Font for all text on vlaardingen.nl; Arial is the huisstijl's screen font, used as fallback"
+        }
+      },
+      "arial": {
+        "font-family": {
+          "value": "Arial, sans-serif",
+          "comment": "Font of the search field on vlaardingen.nl"
+        }
+      },
+      "monospace": {
+        "font-family": {
+          "value": "Monospace, \"Lucida Console\""
+        }
+      },
+      "font-weight": {
+        "bold": { "value": "700" },
+        "semibold": { "value": "600" },
+        "normal": { "value": "400" },
+        "light": { "value": "100" }
+      },
+      "line-height": {
+        "body": { "value": "1.6", "comment": "Line height of body text on vlaardingen.nl" },
+        "heading": { "value": "1.1", "comment": "Line height of h1 to h6 on vlaardingen.nl" }
+      },
+      "scale": {
+        "4xs": { "value": "{vlaardingen.font-size.4xs}" },
+        "3xs": { "value": "{vlaardingen.font-size.3xs}" },
+        "2xs": { "value": "{vlaardingen.font-size.2xs}" },
+        "xs": { "value": "{vlaardingen.font-size.xs}" },
+        "sm": { "value": "{vlaardingen.font-size.sm}" },
+        "md": { "value": "{vlaardingen.font-size.md}" },
+        "lg": { "value": "{vlaardingen.font-size.lg}" },
+        "xl": { "value": "{vlaardingen.font-size.xl}" },
+        "2xl": { "value": "{vlaardingen.font-size.2xl}" },
+        "3xl": { "value": "{vlaardingen.font-size.3xl}" },
+        "4xl": { "value": "{vlaardingen.font-size.4xl}" }
+      }
+    }
+  }
+}

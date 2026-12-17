@@ -1,0 +1,38 @@
+{
+  "utrecht": {
+    "ordered-list": {
+      "font-size": { "value": "{utrecht.document.font-size}" },
+      "line-height": { "value": "{vlaardingen.typography.line-height.body}" },
+      "margin-block-start": { "value": "{vlaardingen.size.sm}" },
+      "margin-block-end": { "value": "{vlaardingen.size.sm}" },
+      "padding-inline-start": { "value": "{vlaardingen.size.xl}" },
+      "item": {
+        "margin-block-start": { "value": "{vlaardingen.size.2xs}" },
+        "margin-block-end": { "value": "{vlaardingen.size.2xs}" },
+        "padding-inline-start": { "value": "1ch" }
+      }
+    },
+    "unordered-list": {
+      "font-size": { "value": "{utrecht.document.font-size}" },
+      "line-height": { "value": "{vlaardingen.typography.line-height.body}" },
+      "margin-block-start": { "value": "{vlaardingen.size.md}" },
+      "margin-block-end": { "value": 0 },
+      "padding-inline-start": { "value": "{vlaardingen.size.xl}" },
+      "item": {
+        "margin-block-start": { "value": 0 },
+        "margin-block-end": { "value": 0 },
+        "padding-inline-start": { "value": 0 }
+      },
+      "marker": {
+        "color": {},
+        "content": {
+          "value": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='13'%3E%3Crect width='9' height='9' fill='%23ee3426'/%3E%3C/svg%3E\")",
+          "comment": "The 9px #ee3426 square bullet of vlaardingen.nl, 8px from the list edge and 5px below the line top. An image because square glyphs come from the visitor's fallback font and differ in size per system."
+        },
+        "font-family": {},
+        "font-weight": {},
+        "font-size": {}
+      }
+    }
+  }
+}

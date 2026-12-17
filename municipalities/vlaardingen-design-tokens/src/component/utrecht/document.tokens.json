@@ -1,0 +1,12 @@
+{
+  "utrecht": {
+    "document": {
+      "background-color": { "value": "{vlaardingen.color.white.100}" },
+      "color": { "value": "{vlaardingen.color.black.0}" },
+      "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+      "font-size": { "value": "{vlaardingen.font-size.md}" },
+      "font-weight": {},
+      "line-height": { "value": "{vlaardingen.typography.line-height.body}" }
+    }
+  }
+}

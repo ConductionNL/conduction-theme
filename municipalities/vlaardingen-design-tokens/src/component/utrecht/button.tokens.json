@@ -1,0 +1,153 @@
+{
+  "utrecht": {
+    "button": {
+      "background-color": { "value": "{vlaardingen.color.primary}" },
+      "border-color": { "value": "{vlaardingen.color.primary}" },
+      "border-radius": { "value": "0px" },
+      "border-width": { "value": "{vlaardingen.size.3xs}" },
+      "color": { "value": "{vlaardingen.color.white.100}" },
+      "font-family": { "value": "{vlaardingen.typography.open-sans.font-family}" },
+      "font-size": { "value": "inherit" },
+      "font-weight": { "value": "inherit" },
+      "inline-size": {},
+      "letter-spacing": {},
+      "line-height": {},
+      "min-block-size": { "value": "34px", "comment": "Height of the pagination items on vlaardingen.nl, so the previous and next buttons line up with them; text buttons stay 44px through their padding" },
+      "min-inline-size": { "value": "34px" },
+      "padding-block-start": { "value": "7px", "comment": "Makes text buttons 44px tall like the search button on vlaardingen.nl" },
+      "padding-block-end": { "value": "7px" },
+      "padding-inline-start": { "value": "{vlaardingen.size.sm}" },
+      "padding-inline-end": { "value": "{vlaardingen.size.sm}" },
+      "text-transform": {},
+      "active": {
+        "background-color": {},
+        "border-color": {},
+        "color": {}
+      },
+      "icon": {
+        "gap": { "value": "{vlaardingen.size.xs}" },
+        "size": {}
+      },
+      "disabled": {
+        "background-color": { "value": "{vlaardingen.color.grey.82}" },
+        "border-color": { "value": "{vlaardingen.color.grey.82}" },
+        "color": { "value": "{vlaardingen.color.grey.50}" }
+      },
+      "focus": {
+        "background-color": {},
+        "border-color": {},
+        "color": {},
+        "scale": {}
+      },
+      "hover": {
+        "background-color": { "value": "{vlaardingen.color.primary-hover}" },
+        "border-color": { "value": "{vlaardingen.color.primary-hover}" },
+        "color": { "value": "{vlaardingen.color.white.100}" },
+        "scale": {}
+      },
+      "pressed": {
+        "background-color": {},
+        "border-color": {},
+        "color": {}
+      },
+      "primary-action": {
+        "background-color": { "value": "{vlaardingen.color.purple.48}" },
+        "border-color": { "value": "{vlaardingen.color.purple.48}" },
+        "border-width": { "value": "{vlaardingen.size.3xs}" },
+        "color": { "value": "{vlaardingen.color.white.100}" },
+        "font-weight": { "value": "{vlaardingen.typography.font-weight.bold}" },
+        "active": {
+          "background-color": {},
+          "border-color": {},
+          "color": {}
+        },
+        "disabled": {
+          "background-color": { "value": "{vlaardingen.color.grey.82}" },
+          "border-color": { "value": "{vlaardingen.color.grey.82}" },
+          "color": { "value": "{vlaardingen.color.grey.50}" }
+        },
+        "hover": {
+          "background-color": { "value": "{vlaardingen.color.red.54}" },
+          "border-color": { "value": "{vlaardingen.color.red.54}" },
+          "color": { "value": "{vlaardingen.color.white.100}" },
+          "text-decoration": { "value": "underline", "comment": "The red call-to-action buttons on vlaardingen.nl underline their text on hover" },
+          "scale": {}
+        },
+        "focus": {
+          "background-color": { "value": "{vlaardingen.color.red.54}" },
+          "border-color": { "value": "{vlaardingen.color.red.54}" },
+          "color": { "value": "{vlaardingen.color.white.100}" }
+        },
+        "pressed": {
+          "background-color": {},
+          "border-color": {},
+          "color": {}
+        }
+      },
+      "secondary-action": {
+        "background-color": { "value": "{vlaardingen.color.white.100}" },
+        "border-color": { "value": "{vlaardingen.color.primary}" },
+        "border-width": { "value": "{vlaardingen.size.3xs}" },
+        "color": { "value": "{vlaardingen.color.primary}" },
+        "font-weight": { "value": "{vlaardingen.typography.font-weight.bold}" },
+        "active": {
+          "background-color": {},
+          "border-color": {},
+          "color": {}
+        },
+        "disabled": {
+          "background-color": { "value": "{vlaardingen.color.grey.82}" },
+          "border-color": { "value": "{vlaardingen.color.grey.82}" },
+          "color": { "value": "{vlaardingen.color.grey.50}" }
+        },
+        "hover": {
+          "background-color": { "value": "{vlaardingen.color.primary}" },
+          "border-color": { "value": "{vlaardingen.color.primary}" },
+          "color": { "value": "{vlaardingen.color.white.100}" }
+        },
+        "focus": {
+          "background-color": { "value": "{vlaardingen.color.primary}" },
+          "border-color": { "value": "{vlaardingen.color.primary}" },
+          "color": { "value": "{vlaardingen.color.white.100}" }
+        },
+        "pressed": {
+          "background-color": {},
+          "border-color": {},
+          "color": {}
+        }
+      },
+      "subtle": {
+        "background-color": {},
+        "border-color": {},
+        "border-width": {},
+        "color": {},
+        "font-weight": {},
+        "active": {
+          "background-color": {},
+          "border-color": {},
+          "color": {}
+        },
+        "disabled": {
+          "background-color": { "value": "{vlaardingen.color.grey.82}" },
+          "border-color": { "value": "{vlaardingen.color.grey.82}" },
+          "color": { "value": "{vlaardingen.color.grey.50}" }
+        },
+        "hover": {
+          "background-color": {},
+          "border-color": {},
+          "color": {}
+        },
+        "focus": {
+          "background-color": {},
+          "border-color": {},
+          "color": {}
+        },
+        "pressed": {
+          "background-color": {},
+          "border-color": {},
+          "color": {}
+        }
+      }
+    }
+  }
+}

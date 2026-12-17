@@ -1,0 +1,28 @@
+{
+  "utrecht": {
+    "space": {
+      "block": {
+        "3xs": { "value": "{vlaardingen.size.3xs}" },
+        "2xs": { "value": "{vlaardingen.size.2xs}" },
+        "xs": { "value": "{vlaardingen.size.xs}" },
+        "sm": { "value": "{vlaardingen.size.sm}" },
+        "md": { "value": "{vlaardingen.size.md}" },
+        "lg": { "value": "{vlaardingen.size.lg}" },
+        "xl": { "value": "{vlaardingen.size.xl}" },
+        "2xl": { "value": "{vlaardingen.size.2xl}" },
+        "3xl": { "value": "{vlaardingen.size.3xl}" }
+      },
+      "inline": {
+        "3xs": { "value": "{vlaardingen.size.3xs}" },
+        "2xs": { "value": "{vlaardingen.size.2xs}" },
+        "xs": { "value": "{vlaardingen.size.xs}" },
+        "sm": { "value": "{vlaardingen.size.sm}" },
+        "md": { "value": "{vlaardingen.size.md}" },
+        "lg": { "value": "{vlaardingen.size.lg}" },
+        "xl": { "value": "{vlaardingen.size.xl}" },
+        "2xl": { "value": "{vlaardingen.size.2xl}" },
+        "3xl": { "value": "{vlaardingen.size.3xl}" }
+      }
+    }
+  }
+}

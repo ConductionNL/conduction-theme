@@ -1,0 +1,36 @@
+{
+  "utrecht": {
+    "table": {
+      "border-collapse": { "value": "collapse" },
+      "background-color": { "value": "{vlaardingen.color.white.100}" },
+      "header": {
+        "font-family": {}
+      },
+      "header-cell": {
+        "text-align": { "value": "center" },
+        "border-inline-end-width": { "value": "{vlaardingen.size.3xs}" },
+        "border-inline-end-style": { "value": "solid" },
+        "border-inline-end-color": { "value": "{vlaardingen.color.white.100}" }
+      },
+      "cell": {
+        "border-inline-end-width": { "value": "{vlaardingen.size.3xs}" },
+        "border-inline-end-style": { "value": "solid" },
+        "border-inline-end-color": { "value": "{vlaardingen.color.white.100}" }
+      },
+      "row": {
+        "hover": {
+          "background-color": { "value": "{vlaardingen.color.grey.97}" },
+          "color": {}
+        }
+      },
+      "body": {
+        "border": {},
+        "border-block-end-color": {},
+        "border-block-end-width": {}
+      },
+      "caption": {
+        "font-style": {}
+      }
+    }
+  }
+}

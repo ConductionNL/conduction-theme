@@ -1,0 +1,13 @@
+{
+  "utrecht": {
+    "form-field": {
+      "description": {
+        "valid-color": { "value": "{vlaardingen.color.succes}" },
+        "warning-color": { "value": "{vlaardingen.color.warning}" },
+        "invalid-color": { "value": "{vlaardingen.color.error}" },
+        "margin-block-end": { "value": "12px" },
+        "margin-block-start": { "value": "12px" }
+      }
+    }
+  }
+}

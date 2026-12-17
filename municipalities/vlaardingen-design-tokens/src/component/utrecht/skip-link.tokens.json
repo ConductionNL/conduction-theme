@@ -1,0 +1,16 @@
+{
+  "utrecht": {
+    "skip-link": {
+      "background-color": { "value": "{vlaardingen.color.white.100}" },
+      "color": { "value": "{vlaardingen.color.primary-hover}" },
+      "min-block-size": { "value": "20px" },
+      "min-inline-size": { "value": "20px" },
+      "padding-block-start": { "value": "6px" },
+      "padding-block-end": { "value": "6px" },
+      "padding-inline-start": { "value": "6px" },
+      "padding-inline-end": { "value": "6px" },
+      "text-decoration": { "value": "underline" },
+      "z-index": { "value": "100000" }
+    }
+  }
+}

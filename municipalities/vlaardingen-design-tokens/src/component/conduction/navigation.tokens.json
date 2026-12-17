@@ -1,0 +1,88 @@
+{
+  "conduction": {
+    "primary": {
+      "top-nav": {
+        "color": { "value": "{vlaardingen.color.primary}" },
+        "background-color": { "value": "{vlaardingen.color.white.100}" },
+        "list": {
+          "border-color": {},
+          "border-style": {},
+          "border-width": {}
+        },
+        "hover": {
+          "color": { "value": "{vlaardingen.color.primary-hover}" },
+          "background-color": { "value": "{vlaardingen.color.white.100}" },
+          "box-shadow": {},
+          "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" }
+        },
+        "current": {
+          "color": { "value": "{vlaardingen.color.black.0}" },
+          "background-color": { "value": "{vlaardingen.color.white.100}" },
+          "box-shadow": { "value": "inset 0 -2px 0 0 {vlaardingen.color.black.0}" },
+          "mobile": {
+            "box-shadow": { "value": "inset 2px 0 0 0 {vlaardingen.color.black.0}" }
+          },
+          "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" }
+        },
+        "dropdown": {
+          "color": { "value": "{vlaardingen.color.black.0}" },
+          "background-color": { "value": "{vlaardingen.color.white.100}" },
+          "border-width": { "value": "0px" },
+          "border-style": { "value": "none" },
+          "border-color": { "value": "transparent" },
+          "hover": {
+            "color": { "value": "{vlaardingen.color.black.0}" },
+            "background-color": { "value": "{vlaardingen.color.petrol.87}" },
+            "box-shadow": { "value": "none" },
+            "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" }
+          },
+          "current": {
+            "color": { "value": "{vlaardingen.color.black.0}" },
+            "background-color": { "value": "{vlaardingen.color.petrol.87}" },
+            "box-shadow": { "value": "unset" },
+            "mobile": {
+              "box-shadow": { "value": "unset" }
+            },
+            "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" }
+          }
+        },
+        "item": {
+          "padding": { "value": "10px" },
+          "border-radius": {},
+          "border-color": {},
+          "border-style": {},
+          "border-width": {},
+          "transition": {}
+        },
+        "padding-inline-end": { "value": "16px" },
+        "padding-inline-start": { "value": "16px" },
+        "padding-block-end": { "value": "16px" },
+        "padding-block-start": { "value": "16px" }
+      }
+    },
+    "secondary": {
+      "top-nav": {
+        "color": { "value": "{vlaardingen.color.primary}" },
+        "background-color": { "value": "transparent" },
+        "hover": {
+          "color": { "value": "{vlaardingen.color.primary-hover}" },
+          "background-color": { "value": "{vlaardingen.color.white.100}" }
+        },
+        "current": {
+          "color": { "value": "{vlaardingen.color.black.0}" },
+          "background-color": { "value": "{vlaardingen.color.white.100}" },
+          "box-shadow": { "value": "inset 0 -2px 0 0 {vlaardingen.color.black.0}" }
+        },
+        "font-size": { "value": "{vlaardingen.font-size.md}" },
+        "font-weight": { "value": "400" },
+        "item": {
+          "padding": { "value": "18px" }
+        },
+        "padding-inline-end": { "value": "16px" },
+        "padding-inline-start": { "value": "16px" },
+        "padding-block-end": { "value": "16px" },
+        "padding-block-start": { "value": "16px" }
+      }
+    }
+  }
+}
