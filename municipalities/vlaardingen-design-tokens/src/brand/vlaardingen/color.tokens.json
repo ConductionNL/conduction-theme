@@ -54,6 +54,9 @@
           "value": "#ccebef",
           "comment": "Sub-menu item hover on vlaardingen.nl"
         },
+        "92": {
+          "value": "#dff2f5"
+        },
         "96": {
           "value": "#eff9fa",
           "comment": "Card and breadcrumb-bar tint on vlaardingen.nl"

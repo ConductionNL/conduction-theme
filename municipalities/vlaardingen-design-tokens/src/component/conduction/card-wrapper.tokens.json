@@ -13,7 +13,7 @@
       "box-shadow": {},
       "color": { "value": "{vlaardingen.color.grey.31}" },
       "hover": {
-        "background-color": {},
+        "background-color": { "value": "{vlaardingen.color.petrol.92}" },
         "color": {},
         "border-color": {},
         "border-style": {},
