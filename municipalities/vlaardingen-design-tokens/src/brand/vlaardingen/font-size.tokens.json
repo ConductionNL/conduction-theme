@@ -1,0 +1,50 @@
+{
+  "vlaardingen": {
+    "font-size": {
+      "4xs": {
+        "value": "0.313rem",
+        "comment": "renders 5px"
+      },
+      "3xs": {
+        "value": "0.5rem",
+        "comment": "renders 8px"
+      },
+      "2xs": {
+        "value": "0.625rem",
+        "comment": "renders 10px"
+      },
+      "xs": {
+        "value": "0.75rem",
+        "comment": "renders 12px"
+      },
+      "sm": {
+        "value": "0.875rem",
+        "comment": "renders 14px"
+      },
+      "md": {
+        "value": "1rem",
+        "comment": "renders 16px, the website's p font-size"
+      },
+      "lg": {
+        "value": "1.2rem",
+        "comment": "renders 19.2px, h4 (website 18px, raised to keep a 20% step)"
+      },
+      "xl": {
+        "value": "1.44rem",
+        "comment": "renders 23.04px, h3 (website 20px, raised to keep a 20% step)"
+      },
+      "2xl": {
+        "value": "1.75rem",
+        "comment": "renders 28px, h2"
+      },
+      "3xl": {
+        "value": "2.5rem",
+        "comment": "renders 40px, h1"
+      },
+      "4xl": {
+        "value": "3.125rem",
+        "comment": "renders 50px, h1 x 1.25"
+      }
+    }
+  }
+}

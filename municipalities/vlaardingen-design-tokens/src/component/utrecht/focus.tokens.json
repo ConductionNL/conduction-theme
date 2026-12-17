@@ -1,0 +1,15 @@
+{
+  "utrecht": {
+    "focus": {
+      "background-color": {},
+      "color": {},
+      "outline-color": { "value": "{vlaardingen.color.black.0}", "comment": "Black like the button and form field focus outline on vlaardingen.nl; the text colour would be white and invisible around buttons" },
+      "outline-offset": { "value": "1px" },
+      "outline-style": { "value": "dashed" },
+      "outline-width": { "value": "1px" },
+      "inverse": {
+        "outline-color": { "value": "transparent", "comment": "vlaardingen.nl draws no contrast ring around its dashed focus outline" }
+      }
+    }
+  }
+}

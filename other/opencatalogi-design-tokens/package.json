@@ -1,6 +1,6 @@
 {
   "version": "1.0.0-alpha.1",
-  "author": "Community for NL Design System",
+  "author": "Conduction",
   "description": "NL Design System design tokens for OpenCatalogi",
   "website": "https://opencatalogi.nl/",
   "keywords": [
@@ -34,7 +34,7 @@
     "style-dictionary": "3.8.0"
   },
   "bugs": {
-    "url": "https://codeberg.org/Conduction/conduction-theme/issues"
+    "url": "https://github.com/ConductionNL/conduction-theme/issues"
   },
-  "homepage": "https://codeberg.org/Conduction/conduction-theme#readme"
+  "homepage": "https://github.com/ConductionNL/conduction-theme#readme"
 }

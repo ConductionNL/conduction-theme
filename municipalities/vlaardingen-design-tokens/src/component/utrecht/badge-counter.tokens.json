@@ -1,0 +1,13 @@
+{
+  "utrecht": {
+    "badge-counter": {
+      "background-color": { "value": "{vlaardingen.color.primary}" },
+      "border-radius": { "value": "50%" },
+      "color": { "value": "{vlaardingen.color.white.100}" },
+      "font-size": { "value": "{utrecht.document.font-size}" },
+      "font-weight": { "value": "{vlaardingen.typography.font-weight.normal}" },
+      "padding-block": { "value": "{vlaardingen.size.2xs}" },
+      "padding-inline": { "value": "{vlaardingen.size.2xs}" }
+    }
+  }
+}

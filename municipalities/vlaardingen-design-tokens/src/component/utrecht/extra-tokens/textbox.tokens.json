@@ -1,0 +1,26 @@
+{
+  "utrecht": {
+    "textbox": {
+      "background-color": { "value": "{vlaardingen.color.petrol.96}", "comment": "The search field on vlaardingen.nl" },
+      "line-height": {},
+      "placeholder": {
+        "color": { "value": "{vlaardingen.color.grey.46}" }
+      },
+      "disabled": {
+        "background-color": { "value": "{vlaardingen.color.grey.90}" }
+      },
+      "focus": {
+        "background-color": { "value": "{vlaardingen.color.petrol.96}" },
+        "border-color": {},
+        "color": { "value": "{vlaardingen.color.black.0}" }
+      },
+      "invalid": {
+        "background-color": {},
+        "color": {}
+      },
+      "read-only": {
+        "background-color": { "value": "{vlaardingen.color.grey.95}" }
+      }
+    }
+  }
+}

@@ -1,11 +1,11 @@
 {
   "name": "@conduction/theme",
-  "version": "2.0.0",
+  "version": "2.2.0",
   "description": "Conduction's design tokens theme",
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://codeberg.org/Conduction/conduction-theme.git"
+    "url": "git+https://github.com/ConductionNL/conduction-theme.git"
   },
   "scripts": {
     "postinstall": "npm run build",
@@ -36,6 +36,7 @@
     "build:stichtse-vecht": "cd ./municipalities/stichtse-vecht-design-tokens && npm run build",
     "build:tubbergen": "cd ./municipalities/tubbergen-design-tokens && npm run build",
     "build:vaals": "cd ./municipalities/vaals-design-tokens && npm run build",
+    "build:vlaardingen": "cd ./municipalities/vlaardingen-design-tokens && npm run build",
     "build:voorschoten": "cd ./municipalities/voorschoten-design-tokens && npm run build",
     "build:wassenaar": "cd ./municipalities/wassenaar-design-tokens && npm run build",
     "build:zutphen": "cd ./municipalities/zutphen-design-tokens && npm run build",
@@ -50,6 +51,7 @@
     "build:migrato": "cd ./other/migrato-design-tokens && npm run build",
     "build:open-webconcept": "cd ./other/open-webconcept-design-tokens && npm run build",
     "build:opencatalogi": "cd ./other/opencatalogi-design-tokens && npm run build",
+    "build:openwoo": "cd ./other/openwoo-design-tokens && npm run build",
     "build:sloterburg": "cd ./other/sloterburg-design-tokens && npm run build",
     "build:xxllnc": "cd ./other/xxllnc-design-tokens && npm run build",
     "build:zuiddrecht": "cd ./other/zuiddrecht-design-tokens && npm run build"
@@ -63,14 +65,16 @@
   "overrides": {
     "style-dictionary": {
       "glob": "^11.0.0"
-    }
+    },
+    "cross-spawn": "^7.1.0",
+    "shell-quote": "^1.11.0"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://codeberg.org/Conduction/conduction-theme/issues"
+    "url": "https://github.com/ConductionNL/conduction-theme/issues"
   },
-  "homepage": "https://codeberg.org/Conduction/conduction-theme#readme",
+  "homepage": "https://github.com/ConductionNL/conduction-theme#readme",
   "devDependencies": {
     "rimraf": "^6.1.3"
   }
